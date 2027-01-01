@@ -48,6 +48,7 @@ Below is a comparison of top commercial IDV orchestration providers, sorted by c
 | **[Signicat](https://www.signicat.com/)** | Private (~€140M / $150M ARR) | Volume-based per-transaction pricing | **Free Developer Sandbox Account** via Signicat Dashboard | European digital identity provider integrating eID schemes, electronic signatures, and compliant onboarding. |
 | **[Jumio](https://www.jumio.com/)** | Private (~$200M+ Annual Bookings) | Enterprise custom volume contracts | Proof-of-Concept / Demo Access upon request | Enterprise identity verification, document validation, AML watchlist screening, and biometric authentication. |
 | **[ID-Pal](https://www.id-pal.com/)** | Private (~$10M+ Raised) | Usage-based SaaS subscription tiers | Request-based Free Demo (no instant self-serve trial) | Turnkey identity verification and KYC/AML compliance platform tailored for SMEs and quick integrations. |
+| **[secuveri](https://secuveri.com/)** | Early stage (Swiss GmbH, founded 2026) | Pay-per-check, **CHF 0.89/verification** (KYC + AML CHF 1.19, age check CHF 0.29) | **Free Tier:** 50 verifications free every month, free sandbox, CHF 50 live credit on approval | Swiss identity and age verification API with configurable workflows: ID documents with NFC chip reading, selfie liveness and face match, morph and deepfake detection, sanctions/PEP screening, proof of address, and EU hosting (Vienna). |
 
 ---
 
